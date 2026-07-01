@@ -1,0 +1,6 @@
+{
+  "name": "RescueVision AI",
+  "description": "Enterprise AI-powered fall detection and emergency response dashboard for smart city construction sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
